@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">MindMate</string>
+    <string name="title_mindmate">MindMate 🧠</string>
+    <string name="subtitle_premium">Your Premium Wellness Companion</string>
+
+    <string name="btn_calm_me">🌿 Calm Me</string>
+    <string name="btn_mood_tracker">😊 Mood Tracker</string>
+    <string name="btn_voice_journal">🎤 Voice Journal</string>
+    <string name="btn_focus_timer">⏱ Focus Timer</string>
+    <string name="btn_thoughts_corner">✨ Thoughts Corner</string>
+    <string name="btn_soothing_sounds">🎵 Soothing Sounds</string>
+    <string name="btn_vent_box">🗑️ Vent Box</string>
+    <string name="btn_thought_challenge">💡 Thought Challenge</string>
+    <string name="btn_worry_delay">⏳ Delay Your Worry</string>
+
+    <string name="btn_rotate">Rotate 🔄</string>
+    <string name="btn_logout">Logout 🚪</string>
+
+    <string name="mood_prompt">How are you feeling today? 😊</string>
+    <string name="mood_happy">😊 Happy</string>
+    <string name="mood_okay">😐 Okay</string>
+    <string name="mood_sad">😢 Sad</string>
+    <string name="mood_calm">🌿 Calm</string>
+    <string name="mood_anxious">😟 Anxious</string>
+    <string name="mood_default_result">Your mood will appear here</string>
+    <string name="mood_last_saved">Last Mood: %1$s</string>
+    <string name="mood_saved_msg">Saved Mood: %1$s</string>
+
+    <string name="title_calm">Take a deep breath 🌿</string>
+    <string name="breath_press_start">Press Start</string>
+    <string name="btn_start_relaxing">Start Relaxing</string>
+    <string name="btn_stop_relaxing">Stop Relaxing</string>
+    <string name="breath_in">Breathe In...</string>
+    <string name="breath_hold">Hold...</string>
+    <string name="breath_out">Breathe Out...</string>
+    <string name="calm_done">You’re calm now 💙</string>
+
+    <string name="title_journal">Journal ✍️</string>
+    <string name="btn_start_recording">Voice Note 🎤</string>
+    <string name="btn_stop_recording">Stop Voice 🛑</string>
+    <string name="status_idle">Status: Idle</string>
+    <string name="status_recording">Recording...</string>
+    <string name="status_error">Error: %1$s</string>
+    <string name="status_saved">Saved at: %1$s</string>
+    <string name="btn_view_recordings">History 🎧</string>
+    <string name="btn_delete_recordings">Delete 🗑️</string>
+    <string name="btn_hide_recordings">Hide Recordings ❌</string>
+
+    <string name="title_recordings">Your Recordings 🎧</string>
+
+    <string name="toast_opening_journal">Opening Journal...</string>
+    <string name="toast_opening_timer">Opening Focus Timer...</string>
+
+    <string name="dialog_delete_title">Delete Recording</string>
+    <string name="dialog_delete_msg">Are you sure you want to delete this recording?</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <string name="hint_write_journal">Write your thoughts here...</string>
+    <string name="btn_save_text">Save Note ✍️</string>
+    <string name="btn_set_reminder">Set Daily Reminder 🔔</string>
+    <string name="reminder_set">Daily reminder set!</string>
+
+    <string name="night_mode_title">Night Calm Mode 🌙</string>
+    <string name="night_mode_desc">It\'s late. Time to wind down and rest your mind.</string>
+
+    <string name="vent_title">Vent Box 🗑️</string>
+    <string name="vent_subtitle">Let it all out. This box never saves anything. Once you leave, it\'s gone forever.</string>
+    <string name="vent_hint">Type your frustrations here...</string>
+    <string name="btn_close_vent">Let It Go &amp; Close</string>
+
+    <string name="challenge_title">Thought Challenge 💡</string>
+    <string name="challenge_prompt">What is the negative thought?</string>
+    <string name="challenge_hint">e.g., I\'m not good enough</string>
+    <string name="btn_challenge">Challenge This Thought</string>
+
+    <string name="worry_title">Delay Your Worry ⏳</string>
+    <string name="worry_desc">Tell your mind: \"I will worry about this in 10 minutes, but for now, I will be at peace.\"</string>
+    <string name="btn_start_worry_timer">Start 10-Minute Break</string>
+
+    <string name="thoughts_subtitle">How are you feeling right now?</string>
+    <string name="zen_garden_title">Zen Garden 🌿</string>
+    <string name="harvest_msg">Golden Harvest! 🍊</string>
+    <string name="starlit_msg">Starlit...</string>
+</resources>

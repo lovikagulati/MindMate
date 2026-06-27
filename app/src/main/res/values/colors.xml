@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Soul-Relaxing Soothing Palette -->
+    <color name="primary">#74B9FF</color> <!-- Calming Sky Blue -->
+    <color name="primaryVariant">#0984E3</color>
+    <color name="onPrimary">#FFFFFF</color>
+
+    <color name="secondary">#A29BFE</color> <!-- Soft Lavender -->
+    <color name="secondaryVariant">#6C5CE7</color>
+    <color name="onSecondary">#FFFFFF</color>
+
+    <color name="background">#F0F4F8</color> <!-- Soft Mist White -->
+    <color name="onBackground">#2D3436</color>
+
+    <color name="surface">#FFFFFF</color>
+    <color name="onSurface">#2D3436</color>
+
+    <color name="error">#FF7675</color>
+    <color name="onError">#FFFFFF</color>
+
+    <!-- Emotion Specific Pastels -->
+    <color name="pastel_blue">#74B9FF</color>
+    <color name="pastel_green">#55E6C1</color>
+    <color name="pastel_pink">#FAB1A0</color>
+    <color name="pastel_yellow">#FFEAA7</color>
+    <color name="pastel_purple">#D6A2E8</color>
+    <color name="pastel_orange">#F3A683</color>
+    <color name="pastel_teal">#63CDDA</color>
+    <color name="pastel_red">#E77F67</color>
+    <color name="pastel_grey">#95A5A6</color>
+    <color name="pastel_tan">#F5CD79</color>
+
+    <color name="text_primary">#2D3436</color>
+    <color name="text_secondary">#7F8C8D</color>
+    <color name="textDark">#2D3436</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="timer_color">#74B9FF</color>
+</resources>

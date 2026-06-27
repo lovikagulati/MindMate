@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "374490132888",
+    "project_id": "mindmate-5b1a5",
+    "storage_bucket": "mindmate-5b1a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:374490132888:android:5045e7e2079c670959fbed",
+        "android_client_info": {
+          "package_name": "com.example.mind_mate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "374490132888-k0gga80c5giiuat4dlccoekl4q2h7gro.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKoEgrKYsyMnbatX_fuDmvSqQDKZDdvrA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "374490132888-k0gga80c5giiuat4dlccoekl4q2h7gro.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
